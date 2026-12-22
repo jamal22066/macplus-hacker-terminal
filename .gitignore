@@ -1,0 +1,10 @@
+# Disk images and extracted applications are other people's copyright: never commit them.
+*.hda
+*.img
+*.dsk
+*.bin
+*.rsrc
+*.data
+*.finf
+venv/
+__pycache__/
